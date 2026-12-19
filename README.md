@@ -6,7 +6,7 @@ I'm a Chemical Engineering undergraduate at BIT Mesra and a founding member of H
 
 ## Featured project
 
-### [BorrowLoop](https://github.com/subhamgiri2305/borrowloop)
+### [CampusBorrow](https://github.com/subhamgiri2305/campusborrow)
 
 A campus rental marketplace where students list things they own and borrow what they need. I took it from problem discovery and PRDs to a live web app.
 
