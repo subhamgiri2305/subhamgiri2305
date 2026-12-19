@@ -12,6 +12,12 @@ A campus rental marketplace where students list things they own and borrow what 
 
 `Next.js` `Tailwind CSS` `Supabase`
 
+## Case studies
+
+### [Consulting case studies](https://github.com/subhamgiri2305/consulting-case-studies)
+
+Two 180 Degrees Consulting team projects, with presentations: market entry for organic sanitary pads in South India, and franchise expansion for a textile brand in Tamil Nadu and Kerala.
+
 ## Experience
 
 - **Hoardify**, Founding Member: go-to-market strategy, vendor onboarding and financial planning
