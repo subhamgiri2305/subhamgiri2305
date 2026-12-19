@@ -14,9 +14,10 @@ A campus rental marketplace where students list things they own and borrow what 
 
 ## Case studies
 
-### [Consulting case studies](https://github.com/subhamgiri2305/consulting-case-studies)
+Team projects with 180 Degrees Consulting, BIT Mesra. Each has a write-up and the presentation.
 
-Two 180 Degrees Consulting team projects, with presentations: market entry for organic sanitary pads in South India, and franchise expansion for a textile brand in Tamil Nadu and Kerala.
+- **[Kolapasi](https://github.com/subhamgiri2305/kolapasi-market-entry):** market entry for organic sanitary pads in South India
+- **[MCR](https://github.com/subhamgiri2305/mcr-franchise-expansion):** franchise expansion for a textile brand in Tamil Nadu and Kerala
 
 ## Experience
 
